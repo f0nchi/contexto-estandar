@@ -9,6 +9,10 @@ Esta guía puede empezar con dos cosas: de quién es la carpeta y dónde están 
 
 Dueño, alcance y qué quiere poder hacer. Si hay contextos de clientes o proyectos, indicá dónde están y cuándo corresponden.
 
+## Trabajos para retomar
+
+Si ya hay trabajos en marcha, podés poner acá el nombre que usa la persona para cada asunto y un enlace al lugar donde se sigue. Respetá la organización y los accesos de cada proyecto.
+
 ## Materiales y documentos
 
 Una línea por documento con contenido, con su ruta relativa y qué aporta. Incluí la ubicación de materiales externos; una referencia no implica acceso.

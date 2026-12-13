@@ -2,6 +2,8 @@
 
 La carpeta `.contexto/` completa de Sole, una analista de datos ficticia que trabaja en una empresa de logística. Es un perfil profesional sin mercado propio, y eso la vuelve un buen ejemplo doble: muestra el estándar en acción y muestra su regla de omisión (territorio, arquitectura y visual no aplican, y `guia.md` lo declara en vez de disimularlo).
 
+En esta carpeta podés entrar por el [trabajo de Sole](planta-de-frio/reporte-semanal.md) o por [cómo prepara el reporte](tareas/reporte-semanal-de-frio/SKILL.md). Sole eligió esa organización. Cada persona puede usar los nombres y las carpetas con que trabaja.
+
 Qué mirar mientras la leés:
 
 - Todo salió de algo que pasó, con las palabras de la dueña citadas textuales.

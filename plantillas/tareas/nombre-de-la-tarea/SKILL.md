@@ -21,7 +21,7 @@ Datos de cada encargo, fuentes, procedimiento cuando exista, formato y criterios
 
 ## Primera aplicación
 
-Una referencia aportada o una aplicación producida, con su contexto y estado de aprobación. Si todavía no existe, declaralo. Los ejemplos orientan futuras aplicaciones.
+Si existe una aplicación, indicá dónde consultarla, qué permite observar, para qué casos sirve y si está aprobada. La pieza completa puede quedar en su proyecto. En la skill escribí el criterio que sirve para otros encargos. Si el ejemplo pertenece a un cliente, conservá ese alcance al consultarlo.
 
 ## Ajustes
 

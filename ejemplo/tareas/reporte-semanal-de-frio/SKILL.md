@@ -5,7 +5,7 @@ description: "Usala cuando Sole te pida armar el reporte semanal de la planta de
 
 # Reporte semanal de frío
 
-> Parte de la carpeta .contexto/ de Sole (ejemplo) · estándar v1.4 · 2026-10-01
+> Parte de la carpeta .contexto/ de Sole (ejemplo) · estándar v2.1 · ejemplo de 2026-10-01
 
 ## Para quién es
 
@@ -22,6 +22,6 @@ Que cada jefe sepa en una lectura qué cambió en su turno y qué puede comprome
 - Tres números como máximo, cada uno con lo que permite hacer.
 - El resto queda en el tablero, con el nombre del tablero.
 
-## Un ejemplo que le salió bien
+## Referencia
 
-"El taller bajó de 12 a 9 días. Podés comprometer entregas con margen. Rotación por turno ya está en el tablero de frío: si algo no te cierra, avisame antes de la reunión del lunes."
+En el [reporte de la planta de frío](../../planta-de-frio/reporte-semanal.md) se ve cómo el cambio de un plazo permite decidir qué entregas comprometer. Para el próximo cierre, tomá los plazos del tablero de esa semana.

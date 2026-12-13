@@ -20,6 +20,10 @@ Una base para trabajar con IA desde el contexto de Sole, analista de datos en un
 
 "Mi laburo no es hacer tableros: es que la persona que decide entienda qué está pasando."
 
+## Trabajos para retomar
+
+- [Planta de frío · Reporte semanal](planta-de-frio/reporte-semanal.md). Es una referencia de cómo Sole comunica una decisión a los jefes de la planta.
+
 ## Orden de lectura
 
 1. Esta guía completa.
