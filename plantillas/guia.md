@@ -13,6 +13,10 @@ Dueño, alcance y qué quiere poder hacer. Si hay contextos de clientes o proyec
 
 Si ya hay trabajos en marcha, podés poner acá el nombre que usa la persona para cada asunto y un enlace al lugar donde se sigue. Respetá la organización y los accesos de cada proyecto.
 
+Si usás esta sección, dejá esta indicación en la guía para quien trabaje con la carpeta.
+
+> Al crear un trabajo o cambiar su estado, actualizá su entrada en «Trabajos para retomar» con el enlace y lo que queda pendiente.
+
 ## Materiales y documentos
 
 Una línea por documento con contenido, con su ruta relativa y qué aporta. Incluí la ubicación de materiales externos; una referencia no implica acceso.
